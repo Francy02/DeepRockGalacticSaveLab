@@ -21,7 +21,7 @@
 Galactic**, up to **Season 07: Contingency Protocol**. It works in the browser: nothing to
 install, and your save never leaves your device.
 
-**[Open Save Lab](https://francy02.github.io/deep-rock-galactic-save-lab/)**
+**[Open Save Lab](https://francy02.github.io/DeepRockGalacticSaveLab/)**
 
 > [!WARNING]
 > **Keep a copy of your original save** before you replace it. Close the game first, so that
@@ -43,18 +43,18 @@ install, and your save never leaves your device.
 - **Collection.** Cosmetics, victory poses, pickaxe parts and Abyss Bar drinks.
 - **Profile.** Performance Pass, games and hours played, Jetty Boots leaderboard.
 - **You see it before you save it.** Review the changes, then download an edited copy.
-- **It speaks your language.** English, [Italian](https://francy02.github.io/deep-rock-galactic-save-lab/it/),
-  [German](https://francy02.github.io/deep-rock-galactic-save-lab/de/),
-  [French](https://francy02.github.io/deep-rock-galactic-save-lab/fr/),
-  [Spanish](https://francy02.github.io/deep-rock-galactic-save-lab/es/) and
-  [Brazilian Portuguese](https://francy02.github.io/deep-rock-galactic-save-lab/pt-br/). The
+- **It speaks your language.** English, [Italian](https://francy02.github.io/DeepRockGalacticSaveLab/it/),
+  [German](https://francy02.github.io/DeepRockGalacticSaveLab/de/),
+  [French](https://francy02.github.io/DeepRockGalacticSaveLab/fr/),
+  [Spanish](https://francy02.github.io/DeepRockGalacticSaveLab/es/) and
+  [Brazilian Portuguese](https://francy02.github.io/DeepRockGalacticSaveLab/pt-br/). The
   names of items, cosmetics and statistics stay in English.
 
 ## How to use it
 
 1. In Steam, open the installation folder of the game and go to `FSD/Saved/SaveGames`.
 2. Copy the file that ends in `_Player.sav` somewhere safe.
-3. Open [Save Lab](https://francy02.github.io/deep-rock-galactic-save-lab/) and drop the file
+3. Open [Save Lab](https://francy02.github.io/DeepRockGalacticSaveLab/) and drop the file
    on the page.
 4. Change what you want, then choose **Review and download**.
 5. With the game closed, put the new file in place of the old one, with the same name.

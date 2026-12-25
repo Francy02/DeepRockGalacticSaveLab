@@ -21,7 +21,7 @@
 Steam**, fino alla **Stagione 07: Contingency Protocol**. Funziona nel browser: niente da
 installare, e il salvataggio non lascia mai il tuo dispositivo.
 
-**[Apri Save Lab](https://francy02.github.io/deep-rock-galactic-save-lab/it/)**
+**[Apri Save Lab](https://francy02.github.io/DeepRockGalacticSaveLab/it/)**
 
 > [!WARNING]
 > **Tieni una copia del salvataggio originale** prima di sostituirlo. Chiudi prima il gioco,
@@ -43,18 +43,18 @@ installare, e il salvataggio non lascia mai il tuo dispositivo.
 - **Collezione.** Cosmetici, pose di vittoria, parti del piccone e bevande dell'Abyss Bar.
 - **Profilo.** Performance Pass, partite e ore giocate, classifica di Jetty Boots.
 - **Vedi tutto prima di salvare.** Rivedi le modifiche, poi scarica una copia modificata.
-- **Parla la tua lingua.** [Italiano](https://francy02.github.io/deep-rock-galactic-save-lab/it/),
-  inglese, [tedesco](https://francy02.github.io/deep-rock-galactic-save-lab/de/),
-  [francese](https://francy02.github.io/deep-rock-galactic-save-lab/fr/),
-  [spagnolo](https://francy02.github.io/deep-rock-galactic-save-lab/es/) e
-  [portoghese brasiliano](https://francy02.github.io/deep-rock-galactic-save-lab/pt-br/). I nomi
+- **Parla la tua lingua.** [Italiano](https://francy02.github.io/DeepRockGalacticSaveLab/it/),
+  inglese, [tedesco](https://francy02.github.io/DeepRockGalacticSaveLab/de/),
+  [francese](https://francy02.github.io/DeepRockGalacticSaveLab/fr/),
+  [spagnolo](https://francy02.github.io/DeepRockGalacticSaveLab/es/) e
+  [portoghese brasiliano](https://francy02.github.io/DeepRockGalacticSaveLab/pt-br/). I nomi
   di oggetti, cosmetici e statistiche restano in inglese.
 
 ## Come si usa
 
 1. Da Steam apri la cartella di installazione del gioco e vai in `FSD/Saved/SaveGames`.
 2. Copia in un posto sicuro il file che finisce con `_Player.sav`.
-3. Apri [Save Lab](https://francy02.github.io/deep-rock-galactic-save-lab/it/) e trascina il
+3. Apri [Save Lab](https://francy02.github.io/DeepRockGalacticSaveLab/it/) e trascina il
    file sulla pagina.
 4. Cambia quello che vuoi, poi scegli **Rivedi e scarica**.
 5. Con il gioco chiuso, metti il file nuovo al posto del vecchio, con lo stesso nome.
