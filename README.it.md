@@ -17,6 +17,11 @@
   <a href="#riconoscimenti">Riconoscimenti</a>
 </p>
 
+<p align="center">
+  <a href="https://dsc.gg/chillinroom"><img src="https://img.shields.io/badge/Discord-Chillin%27%20Room-5865F2" alt="Discord: Chillin' Room"></a>
+  <a href="https://ko-fi.com/francy02"><img src="https://img.shields.io/badge/Sostienimi%20su%20Ko--fi-72a4f2" alt="Sostienimi su Ko-fi"></a>
+</p>
+
 **Deep Rock Galactic Save Lab è un editor gratuito dei salvataggi di Deep Rock Galactic per
 Steam**, fino alla **Stagione 07: Contingency Protocol**. Funziona nel browser: niente da
 installare, e il salvataggio non lascia mai il tuo dispositivo.
@@ -139,6 +144,12 @@ inglese, come aggiornarli da una copia installata del gioco.
 - L'[icona di GitHub](https://fontawesome.com/icons/github?f=brands&s=solid) è di Font Awesome Free,
   di Fonticons, Inc., con licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Le icone
   del piccone e del salvataggio sono state disegnate per questo progetto.
+
+## Comunità e sostegno
+
+- **[Chillin' Room](https://dsc.gg/chillinroom)** è il mio server Discord: passa a salutare.
+- Save Lab è gratis. Se ti piace, puoi [sostenermi su Ko-fi](https://ko-fi.com/francy02): non sblocca niente, ma
+  aiuta.
 
 ## Note legali
 
